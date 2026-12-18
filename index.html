@@ -97,39 +97,23 @@
             transform: translateY(3px);
             box-shadow: 0 1px 0 rgba(0,0,0,0.12);
         }
-
-        /* Immagine decorativa fissa sul margine sinistro a quadretti */
-        .bg-maestra-sx {
-            position: fixed;
-            left: 16px;
-            top: 160px;
-            width: 240px;
-            border-radius: 14px;
-            border: 3px solid #cbd5e1;
-            box-shadow: 0 6px 16px rgba(15, 23, 42, 0.12);
-            opacity: 0.9;
-            pointer-events: none;
-            z-index: 0;
-        }
-
-        /* Su schermi fino a 1250px nasconde l'immagine per non coprire gli esercizi */
-        @media (max-width: 1250px) {
-            .bg-maestra-sx {
-                display: none;
-            }
-        }
     </style>
 </head>
 <body class="min-h-screen flex flex-col items-center p-3 sm:p-6 pb-12 relative">
 
+    <!-- ILLUSTRAZIONE INTRODUTTIVA -->
+    <section class="relative z-10 w-full max-w-4xl mb-5">
+        <div class="overflow-hidden rounded-3xl border-2 border-blue-200
     <!-- Immagine decorativa sul margine sinistro a quadretti -->
     <img
-        src="image_fa3d69.jpg"
+        src="immagine.jfif"
         alt=""
         aria-hidden="true"
         onerror="this.style.display='none'"
         class="bg-maestra-sx"
     >
+        </div>
+    </section>
 
     <!-- HEADER -->
     <header class="relative z-10 w-full max-w-4xl bg-white/95 backdrop-blur rounded-3xl shadow-md border-2 border-blue-200 p-4 sm:px-6 flex flex-col gap-3 mb-5">
